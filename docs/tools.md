@@ -1,6 +1,6 @@
 # Tool reference
 
-Nova MCP exposes a pre-modelled Amazon data layer. 55 tools take structured filters and return tables, so a typical seller question resolves in one call. Every call records a one-line reason, so you can see in Nova how your data was used.
+Nova MCP exposes a pre-modelled Amazon data layer. 56 tools take structured filters and return tables, so a typical seller question resolves in one call. Every call records a one-line reason, so you can see in Nova how your data was used.
 
 ## Sales, profit and diagnosis
 
@@ -52,6 +52,7 @@ Sales, traffic, P&L and the Amazon shelf of a Vendor Central account read throug
 | `query_listing_health` | Suppressed, not buyable, Buy Box lost, catalog issues |
 | `get_listing_content` / `update_listing_content` / `get_listing_change_status` | Read the editable content of a listing as Amazon holds it, change it (title, bullets, description, backend keywords, attributes; never price or stock) and follow the change until Amazon publishes it |
 | `get_listing_prices` | The prices of a listing as Amazon holds them now, read live: price, dated sale prices, the minimum and maximum prices you allow, Business price and quantity discounts. Read only |
+| `update_listing_prices` | Prepare a change of price, dated sale price, minimum or maximum price for up to 50 SKUs of one account and marketplace. Nothing is sent from the conversation: the tool returns a link, and you check and confirm each line on a Nova page. A large move asks for its own tick. Follow it with `get_listing_change_status` |
 | `query_bsr` | Best Seller Rank for your own ASINs, latest or time series |
 | `query_reviews` | Reviews, critical reviews, review rate and star rating per ASIN |
 | `query_subscribe_and_save` | Subscribe & Save health, offers, eligibility changes |
